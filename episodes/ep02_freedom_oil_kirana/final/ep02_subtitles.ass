@@ -1,0 +1,53 @@
+[Script Info]
+Title: Motu Patlu EP02 - Freedom Oil Kirana
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: BadgeBox,Nirmala UI,30,&H38120E0A,&H000000FF,&H003BD4FF,&H00000000,0,0,0,0,100,100,0,0,1,2.2,0,7,0,0,0,1
+Style: BadgeText,Nirmala UI,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1,4,0,0,0,1
+Style: SubBox,Nirmala UI,46,&H42120E0A,&H000000FF,&H003BD4FF,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0,7,0,0,0,1
+Style: SubText,Nirmala UI,46,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.4,1.2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+; --- Persistent Top-Left Brand Pill (✦ మోటూ పట్లూ కామెడీ) ---
+Dialogue: 0,0:00:00.00,0:00:26.99,BadgeBox,,0,0,0,,{\pos(46,74)\p1}m 26 0 l 354 0 b 369 0 380 11 380 26 l 380 32 b 380 47 369 58 354 58 l 26 58 b 11 58 0 47 0 32 l 0 26 b 0 11 11 0 26 0{\p0}
+Dialogue: 1,0:00:00.00,0:00:26.99,BadgeText,,0,0,0,,{\pos(68,103)}{\c&H003BD4FF&}✦ {\c&H00FFFFFF&}మోటూ పట్లూ కామెడీ
+
+; --- Card 1 (seg_01: Motu oil request) ---
+Dialogue: 2,0:00:00.45,0:00:02.45,SubBox,,0,0,0,,{\pos(100,1455)\p1}m 28 0 l 852 0 b 868 0 880 12 880 28 l 880 116 b 880 132 868 144 852 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:00.45,0:00:02.45,SubText,,0,0,0,,{\pos(540,1527)}ఆంటీ!\Nఒక ఆయిల్ ప్యాకెట్ ఇవ్వండి.
+
+; --- Card 2 (seg_01: Aunty asks brand) ---
+Dialogue: 2,0:00:03.40,0:00:05.55,SubBox,,0,0,0,,{\pos(100,1455)\p1}m 28 0 l 852 0 b 868 0 880 12 880 28 l 880 116 b 880 132 868 144 852 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:03.40,0:00:05.55,SubText,,0,0,0,,{\pos(540,1527)}ఏ బ్రాండ్ కావాలి మోటూ?\Nపేరు చెప్పు!
+
+; --- Card 3 (seg_01: Motu deadpan riddle) ---
+Dialogue: 2,0:00:05.65,0:00:07.85,SubBox,,0,0,0,,{\pos(100,1455)\p1}m 28 0 l 852 0 b 868 0 880 12 880 28 l 880 116 b 880 132 868 144 852 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:05.65,0:00:07.85,SubText,,0,0,0,,{\pos(540,1527)}అదే ఆంటీ…\N{\c&H003BD4FF&}పెళ్లయిన వాడికి లేనిది!{\c&H00FFFFFF&}
+
+; --- Card 4 (seg_01: Aunty puzzled echo) ---
+Dialogue: 2,0:00:08.60,0:00:11.60,SubBox,,0,0,0,,{\pos(90,1455)\p1}m 28 0 l 872 0 b 888 0 900 12 900 28 l 900 116 b 900 132 888 144 872 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:08.60,0:00:11.60,SubText,,0,0,0,,{\pos(540,1527)}{\c&H003BD4FF&}పెళ్లయిన వాడికి లేనిదా?{\c&H00FFFFFF&}\Nఅదేం ఆయిల్ రా బాబూ?
+
+; --- Card 5 (seg_02_v3: Motu instant point & reveal) ---
+Dialogue: 2,0:00:12.25,0:00:14.45,SubBox,,0,0,0,,{\pos(125,1455)\p1}m 28 0 l 802 0 b 818 0 830 12 830 28 l 830 116 b 830 132 818 144 802 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:12.25,0:00:14.45,SubText,,0,0,0,,{\pos(540,1527)}అదే ఆంటీ…\N{\c&H003BD4FF&}ఫ్రీడమ్ ఆయిల్!{\c&H00FFFFFF&}
+
+; --- Card 6 (seg_02_v3: Aunty lightbulb realization) ---
+Dialogue: 2,0:00:15.20,0:00:16.70,SubBox,,0,0,0,,{\pos(145,1480)\p1}m 26 0 l 764 0 b 779 0 790 11 790 26 l 790 68 b 790 83 779 94 764 94 l 26 94 b 11 94 0 83 0 68 l 0 26 b 0 11 11 0 26 0{\p0}
+Dialogue: 3,0:00:15.20,0:00:16.70,SubText,,0,0,0,,{\pos(540,1527)}ఓహో! {\c&H003BD4FF&}ఫ్రీడమ్ ఆయిల్!{\c&H00FFFFFF&}
+
+; --- Card 7 (seg_02_v3: Aunty joke compliment + handover) ---
+Dialogue: 2,0:00:16.72,0:00:19.45,SubBox,,0,0,0,,{\pos(145,1480)\p1}m 26 0 l 764 0 b 779 0 790 11 790 26 l 790 68 b 790 83 779 94 764 94 l 26 94 b 11 94 0 83 0 68 l 0 26 b 0 11 11 0 26 0{\p0}
+Dialogue: 3,0:00:16.72,0:00:19.45,SubText,,0,0,0,,{\pos(540,1527)}భలే జోక్ వేశావ్ మోటూ!
+
+; --- Card 8 (seg_02_v3: Motu 4th-wall Like & Follow CTA) ---
+Dialogue: 2,0:00:22.05,0:00:24.95,SubBox,,0,0,0,,{\pos(100,1455)\p1}m 28 0 l 852 0 b 868 0 880 12 880 28 l 880 116 b 880 132 868 144 852 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:22.05,0:00:24.95,SubText,,0,0,0,,{\pos(540,1527)}{\c&H003BD4FF&}నచ్చితే లైక్ కొట్టి,{\c&H00FFFFFF&}\N{\c&H003BD4FF&}పేజ్‌ని ఫాలో అవ్వండి!{\c&H00FFFFFF&}

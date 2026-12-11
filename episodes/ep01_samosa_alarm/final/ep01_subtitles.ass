@@ -1,0 +1,61 @@
+[Script Info]
+Title: Motu Patlu EP01 - Samosa Alarm
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: BadgeBox,Nirmala UI,30,&H38120E0A,&H000000FF,&H003BD4FF,&H00000000,0,0,0,0,100,100,0,0,1,2.2,0,7,0,0,0,1
+Style: BadgeText,Nirmala UI,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1,4,0,0,0,1
+Style: SubBox,Nirmala UI,46,&H42120E0A,&H000000FF,&H003BD4FF,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0,7,0,0,0,1
+Style: SubText,Nirmala UI,46,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.4,1.2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+; --- Persistent Top-Left Brand Pill (✦ మోటూ పట్లూ కామెడీ) ---
+Dialogue: 0,0:00:00.00,0:00:28.99,BadgeBox,,0,0,0,,{\pos(46,74)\p1}m 26 0 l 354 0 b 369 0 380 11 380 26 l 380 32 b 380 47 369 58 354 58 l 26 58 b 11 58 0 47 0 32 l 0 26 b 0 11 11 0 26 0{\p0}
+Dialogue: 1,0:00:00.00,0:00:28.99,BadgeText,,0,0,0,,{\pos(68,103)}{\c&H003BD4FF&}✦ {\c&H00FFFFFF&}మోటూ పట్లూ కామెడీ
+
+; --- Card 1 (seg_01_v4: Patlu warning 1) ---
+Dialogue: 2,0:00:00.45,0:00:02.65,SubBox,,0,0,0,,{\pos(100,1455)\p1}m 28 0 l 852 0 b 868 0 880 12 880 28 l 880 116 b 880 132 868 144 852 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:00.45,0:00:02.65,SubText,,0,0,0,,{\pos(540,1527)}మోటూ, సమోసాని\Nచేత్తో ముట్టుకోకు.
+
+; --- Card 2 (seg_01_v4: Patlu warning 2 - gold keyword) ---
+Dialogue: 2,0:00:02.85,0:00:03.95,SubBox,,0,0,0,,{\pos(165,1480)\p1}m 26 0 l 724 0 b 739 0 750 11 750 26 l 750 68 b 750 83 739 94 724 94 l 26 94 b 11 94 0 83 0 68 l 0 26 b 0 11 11 0 26 0{\p0}
+Dialogue: 3,0:00:02.85,0:00:03.95,SubText,,0,0,0,,{\pos(540,1527)}{\c&H003BD4FF&}అలారం మోగుతుంది!{\c&H00FFFFFF&}
+
+; --- Card 3 (seg_01_v4: Motu innocent reply) ---
+Dialogue: 2,0:00:04.20,0:00:06.15,SubBox,,0,0,0,,{\pos(100,1455)\p1}m 28 0 l 852 0 b 868 0 880 12 880 28 l 880 116 b 880 132 868 144 852 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:04.20,0:00:06.15,SubText,,0,0,0,,{\pos(540,1527)}చేత్తోనా?\N{\c&H003BD4FF&}అస్సలు ముట్టుకోను!{\c&H00FFFFFF&}
+
+; --- Card 4 (seg_01_v4: Patlu caught him) ---
+Dialogue: 2,0:00:09.55,0:00:10.85,SubBox,,0,0,0,,{\pos(165,1480)\p1}m 26 0 l 724 0 b 739 0 750 11 750 26 l 750 68 b 750 83 739 94 724 94 l 26 94 b 11 94 0 83 0 68 l 0 26 b 0 11 11 0 26 0{\p0}
+Dialogue: 3,0:00:09.55,0:00:10.85,SubText,,0,0,0,,{\pos(540,1527)}మోటూ! నేనేం చెప్పాను?
+
+; --- Card 5 (seg_01_v4: Motu teeth punchline - widest 2-line card) ---
+Dialogue: 2,0:00:10.95,0:00:14.15,SubBox,,0,0,0,,{\pos(90,1455)\p1}m 28 0 l 872 0 b 888 0 900 12 900 28 l 900 116 b 900 132 888 144 872 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:10.95,0:00:14.15,SubText,,0,0,0,,{\pos(540,1527)}చేత్తో ముట్టుకోవద్దన్నావు.\N{\c&H003BD4FF&}పళ్లతో కొరకొద్దని{\c&H00FFFFFF&} చెప్పలేదుగా!
+
+; --- Card 6 (seg_02_v1: Patlu camera threat) ---
+Dialogue: 2,0:00:14.55,0:00:16.35,SubBox,,0,0,0,,{\pos(165,1480)\p1}m 26 0 l 724 0 b 739 0 750 11 750 26 l 750 68 b 750 83 739 94 724 94 l 26 94 b 11 94 0 83 0 68 l 0 26 b 0 11 11 0 26 0{\p0}
+Dialogue: 3,0:00:14.55,0:00:16.35,SubText,,0,0,0,,{\pos(540,1527)}ఈసారి {\c&H003BD4FF&}కెమెరా పెడతా!{\c&H00FFFFFF&}
+
+; --- Card 7 (seg_02_v1: Motu camera request 1) ---
+Dialogue: 2,0:00:16.70,0:00:19.05,SubBox,,0,0,0,,{\pos(100,1455)\p1}m 28 0 l 852 0 b 868 0 880 12 880 28 l 880 116 b 880 132 868 144 852 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:16.70,0:00:19.05,SubText,,0,0,0,,{\pos(540,1527)}కెమెరానా? అయితే\Nఇంకో సమోసా తీసుకురా.
+
+; --- Card 8 (seg_02_v1: Motu first take line) ---
+Dialogue: 2,0:00:19.10,0:00:20.70,SubBox,,0,0,0,,{\pos(90,1480)\p1}m 26 0 l 874 0 b 889 0 900 11 900 26 l 900 68 b 900 83 889 94 874 94 l 26 94 b 11 94 0 83 0 68 l 0 26 b 0 11 11 0 26 0{\p0}
+Dialogue: 3,0:00:19.10,0:00:20.70,SubText,,0,0,0,,{\pos(540,1527)}{\c&H003BD4FF&}మొదటి టేక్{\c&H00FFFFFF&} రికార్డ్ కాలేదుగా!
+
+; --- Card 9 (seg_02_v1: Motu panicked protest) ---
+Dialogue: 2,0:00:22.20,0:00:24.20,SubBox,,0,0,0,,{\pos(100,1455)\p1}m 28 0 l 852 0 b 868 0 880 12 880 28 l 880 116 b 880 132 868 144 852 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:22.20,0:00:24.20,SubText,,0,0,0,,{\pos(540,1527)}అరే! ముందు\N{\c&H003BD4FF&}కెమెరా ఆన్ చెయ్యి!{\c&H00FFFFFF&}
+
+; --- Card 10 (seg_02_v1: Patlu practice turnaround) ---
+Dialogue: 2,0:00:24.35,0:00:26.50,SubBox,,0,0,0,,{\pos(100,1455)\p1}m 28 0 l 852 0 b 868 0 880 12 880 28 l 880 116 b 880 132 868 144 852 144 l 28 144 b 12 144 0 132 0 116 l 0 28 b 0 12 12 0 28 0{\p0}
+Dialogue: 3,0:00:24.35,0:00:26.50,SubText,,0,0,0,,{\pos(540,1527)}అక్కర్లేదు మోటూ.\N{\c&H003BD4FF&}ఇది ప్రాక్టీస్!{\c&H00FFFFFF&}

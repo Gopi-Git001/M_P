@@ -1,0 +1,22 @@
+STYLE & LIGHTING: High-craft 3D Pixar / modern Indian 3D cartoon feature-animation style, exact same golden-afternoon sunlit Indian neighborhood kirana store matching Segment 01, warm teak wooden counter in foreground with glass biscuit jar, colorful generic hanging snack strips, and wooden shelves behind Aunty featuring a prominent bright yellow blank sunflower-oil pouch (NO legible brand text on pouch!) softly blurred in shallow depth of field (f/2.4), expressive oversized cartoon eyes with crisp catchlights, vertical 9:16 framing, 24fps smooth animation.
+
+STRICT CHARACTER SEPARATION LOCK (NEVER BLEND FACES OR SWAP OUTFITS; 180-DEGREE SPATIAL LOCK):
+- Ingredient 1 ONLY — Motu (STRICTLY SCREEN-LEFT, outside counter): plump round belly, shiny bald head with fluffy black hair tufts strictly at lower sides and back, thick curled black handlebar mustache, bold eyebrows, clean 5-finger hands, wearing bright red full-sleeve kurta, sleeveless navy-blue Nehru vest, mustard-yellow pajama.
+- Ingredient 2 ONLY — Kirana Aunty (STRICTLY SCREEN-RIGHT, behind counter): warm middle-aged South Indian woman, black hair in low bun, red bindi, gold nose stud, gold mangalsutra & bangles, wearing vibrant royal-purple floral saree with gold border and maroon blouse, clean 5-finger hands. NEVER swap outfits or put Motu's mustache on Aunty!
+
+15-SECOND MULTI-BEAT DIRECTION (START ACTION IMMEDIATELY AT 0.0s; FINISH ALL SPEECH BY 11.6s; 100% CLEAN 3D LAUGH FINALE!):
+- [0.0-2.0s]: Two-Shot MCU (Motu left, Aunty right). Aunty keeps scratching her head confused with lips pressed CLOSED; ZERO speech yet — Motu's eyes brighten with a playful idea and he raises his clean 5-finger right index finger pointing past Aunty toward the bright yellow oil pouch on the wooden shelf behind her!
+- [2.0-5.0s]: Motu keeps pointing straight at the bright yellow oil pouch on the shelf with an innocent deadpan grin while speaking; Aunty turns her eyes toward the shelf following his finger with lips pressed CLOSED.
+- [5.0-8.6s]: LIGHTBULB REVEAL & GROUNDED HANDOVER: Aunty's eyes pop wide with realization, she bursts into a big joyful laugh while speaking, turns smoothly 45 degrees toward the shelf, physically grips the bright yellow blank oil pouch firmly in her clean 5-finger right hand (solid realistic weight — zero floating!), and hands it directly across the wooden counter into Motu's waiting 5-finger hands! Motu receives the pouch with lips pressed CLOSED.
+- [8.6-11.6s]: Two-Shot MCU: Motu hugs the bright yellow oil pouch happily against his round red-kurta belly beaming cheekily while speaking, finishing cleanly by 11.6s; Aunty chuckles behind the counter with a closed-lip smile.
+- [11.6-15.0s]: 100% CLEAN 3D ANIMATED PAYOFF — Both Motu (hugging the yellow oil pouch) and Kirana Aunty (behind the wooden counter) throw their heads back laughing heartily together!
+
+AUDIO, DIALOGUE & TELUGU SLANG (NATURAL COLLOQUIAL ANDHRA/TELANGANA TELUGU + TENGLISH — STRICT VOICE GENDER & ANTI-STUTTER LOCK):
+- [0.0-2.0s] SFX ONLY (NO dialogue): Soft room ambience + crisp playful cartoon pop as Motu points.
+- [2.0-5.0s] Motu (STRICTLY PLAYFUL DEADPAN MALE VOICE — NEVER FEMALE; articulate every syllable cleanly ONCE): "అదే ఆంటీ… ఫ్రీడమ్ ఆయిల్!"
+- [5.1-8.5s] Kirana Aunty (STRICTLY DELIGHTED LAUGHING TELUGU FEMALE VOICE — NEVER MALE; bright realization lift, articulate clearly ONCE): "ఓహో! ఫ్రీడమ్ ఆయిల్ ప్యాకెట్టా?! భలే జోక్ వేశావ్ మోటూ!"
+- [8.6-11.6s] Motu (STRICTLY DELIGHTED CHEEKY MALE VOICE — finish cleanly by 11.6s, ZERO stutters): "అంతేగా ఆంటీ! ఫ్రీడమ్ ఇక్కడే దొరుకుతుంది!"
+- [11.6-14.9s] 100% 3D ANIMATED LAUGH AUDIO: Hearty contagious 3D animated laughter from Motu & Kirana Aunty ("హహహహహ!") + upbeat comic woodwind/brass turnaround sting!
+- SFX & BGM: Crisp "ting!" chime at 5.0s on lightbulb realization, realistic pouch rustle on handover, upbeat comic sting at 11.6s.
+
+NEGATIVE CONSTRAINTS: STRICTLY 100% 3D ANIMATED MOTU PATLU WORLD ONLY (NO live-action humans, NO laughing-person meme cutaways, NO real-world footage), STRICTLY NO floating or teleporting oil pouch during shelf pickup/handover, STRICTLY NO lip movement on non-speaking listeners, NEVER swap outfits or blend faces, NEVER wrong voice gender, NEVER clip the last word at 15.0s, NO stuttering, doubled vattulu, or repeated Telugu words, NO baked-in text, NO subtitles, NO `@handles`, NO corner watermarks or AI sparkles, NO legible or garbled text on the yellow oil pouch or background shelves, NO extra fingers or 4-finger/6-finger hands.

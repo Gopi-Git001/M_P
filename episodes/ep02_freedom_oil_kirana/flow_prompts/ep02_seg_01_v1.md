@@ -1,0 +1,21 @@
+STYLE & LIGHTING: High-craft 3D Pixar / modern Indian 3D cartoon feature-animation style, warm golden-afternoon sunlit Indian neighborhood kirana store in Furfuri Nagar, warm teak wooden counter in lower-middle foreground holding a clear glass biscuit jar, burlap grain sacks near the floor, colorful hanging snack strips overhead, and wooden shelves behind the counter stocked with colorful generic bottles and a bright yellow blank oil pouch softly blurred in shallow depth of field (f/2.4). Rich fabric & skin textures, expressive oversized cartoon eyes with crisp white catchlights, vertical 9:16 framing, 24fps smooth animation.
+
+STRICT CHARACTER SEPARATION LOCK (NEVER BLEND FACES OR SWAP OUTFITS; 180-DEGREE SPATIAL LOCK):
+- Ingredient 1 ONLY — Motu (STRICTLY SCREEN-LEFT, standing outside counter): plump round belly, shiny bald head with fluffy black hair tufts strictly at lower sides and back, thick curled black handlebar mustache, bold eyebrows, clean 5-finger hands, wearing bright red full-sleeve kurta, sleeveless navy-blue Nehru vest, mustard-yellow pajama.
+- Ingredient 2 ONLY — Kirana Aunty (STRICTLY SCREEN-RIGHT, standing behind wooden counter): warm middle-aged South Indian woman, black hair in low bun, red bindi, gold nose stud, gold mangalsutra & bangles, wearing vibrant royal-purple floral saree with gold border and maroon blouse, clean 5-finger hands. NEVER swap outfits or put Motu's mustache on Aunty!
+
+15-SECOND MULTI-BEAT DIRECTION (START ACTION IMMEDIATELY AT 0.0s; FINISH ALL SPEECH BY 13.6s; STRICT CLOSED-MOUTH RULE FOR LISTENERS!):
+- [0.0-3.4s]: Two-Shot MCU (Motu left, Aunty right). Motu takes two brisk steps up to the wooden counter extending his clean 5-finger right hand palm-up casually while speaking; Kirana Aunty smiles warmly behind the counter with lips pressed tightly CLOSED.
+- [3.4-6.3s]: Two-Shot MCU: Aunty leans slightly forward politely over the counter while speaking; Motu stands completely straight-faced on the left with lips pressed tightly CLOSED.
+- [6.3-10.4s]: Tight Two-Shot: Motu delivers his riddle with 100% wide-eyed deadpan innocence (ZERO smile or smirk!) and casual palm-up gesture; Aunty listens silently on the right with lips CLOSED as her eyebrows start to knit.
+- [10.4-13.6s]: OTS Push-In onto Kirana Aunty (Motu's red shoulder left edge): Aunty furrows her brows deeply, tilts her head, and scratches the side of her head with her clean 5-finger left hand totally stumped while speaking, finishing cleanly by 13.6s; Motu watches straight-faced with lips CLOSED.
+- [13.6-15.0s]: PURE VISUAL CONFUSION HOLD (ZERO speech): Aunty taps her chin squinting sideways at the shelves completely clueless while Motu remains deadpan with lips CLOSED.
+
+AUDIO, DIALOGUE & TELUGU SLANG (NATURAL COLLOQUIAL ANDHRA/TELANGANA TELUGU — STRICT VOICE GENDER & ANTI-STUTTER LOCK):
+- [0.2-3.4s] Motu (STRICTLY WARM PLAYFUL DEADPAN MALE VOICE — NEVER FEMALE; natural Telugu street cadence, articulate every syllable cleanly ONCE): "ఆంటీ! ఒక ఆయిల్ ప్యాకెట్ ఇవ్వండి."
+- [3.5-6.2s] Kirana Aunty (STRICTLY WARM EXPRESSIVE TELUGU FEMALE VOICE — NEVER MALE; natural Telugu cadence): "ఏ బ్రాండ్ కావాలి మోటూ? పేరు చెప్పు!"
+- [6.4-10.4s] Motu (STRICTLY DEADPAN STRAIGHT-FACED MALE VOICE — articulate every syllable cleanly ONCE, ZERO stutters): "అదే ఆంటీ… పెళ్లయిన వాడికి లేనిది!"
+- [10.5-13.6s] Kirana Aunty (STRICTLY PUZZLED EXPRESSIVE TELUGU FEMALE VOICE — finish cleanly by 13.6s, ZERO doubled consonants or stutters): "పెళ్లయిన వాడికి లేనిదా? అదేం ఆయిల్ రా బాబూ?"
+- SFX & BGM: Natural sunlit Indian street ambience (brisk footsteps, faint birds) during setup, ZERO loud constant BGM, playful questioning cartoon flute trill from 10.5s to 15.0s.
+
+NEGATIVE CONSTRAINTS: STRICTLY 100% 3D ANIMATED MOTU PATLU WORLD ONLY (NO live-action humans, NO meme cutaways, NO real-world footage), STRICTLY NO lip movement on non-speaking listeners or during the 13.6-15.0s confusion hold, NEVER swap outfits or blend faces, NEVER wrong voice gender, NEVER clip the last word at 15.0s, NO stuttering, doubled vattulu, or repeated Telugu words, NO baked-in text, NO subtitles, NO `@handles`, NO corner watermarks or AI sparkles, NO legible or garbled text on background shelves/bottles/snack strips/oil pouches, NO extra fingers or 4-finger/6-finger hands.
